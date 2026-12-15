@@ -1,0 +1,4 @@
+interface:
+  display_name: "科幻巨构 · 写实建模与光影"
+  short_description: "从多角度参考推导巨构结构，用 Blender 制作可信的材质、光影和静帧盲审迭代"
+  default_prompt: "用 $sci-fi-megastructure 制作 Blender 写实巨构场景。若我没指定输出尺寸，先让我选 1080p（推荐）或 4K，再用轻量预览做最多三轮静帧盲审。"
